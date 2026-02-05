@@ -1,0 +1,142 @@
+.body{
+    margin: 0%;
+    padding: 0%;
+}
+.p{
+    font-size: 15px;
+    color: white;
+}
+.pre{
+    font-size: 20px;
+    color: white;
+}
+.right{
+    display: flex;
+
+}
+.nav{
+    font-size: 20px;
+    gap: 17px;
+    background-color: cadetblue;
+    text-decoration: none;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+}
+.nav .tirth a:hover{
+    transition: .10s;
+    transform: scale(3.05);
+} 
+.main-img{
+ width: 100%;
+ height: 550px;
+ border: 1px solid black;
+}
+
+
+
+
+
+.main-div{
+    width: 100%;
+    height: 500px;
+    border: 1px solid black;
+    display: flex;
+   
+
+}
+
+
+.img1{
+    width: 352px;
+    height: 420px;
+    /* border: 1px solid black; */
+}
+
+
+
+
+.img1-h1{
+    width: 100%;
+    height: 50px;
+    /* border: 1px solid black; */
+}
+
+
+
+.img1-main-img-div{
+    width: 100%;
+    height: 448px;
+   
+
+
+}
+
+.top-img{
+    width: 50%;
+    height: 49%;
+    /* background-color: aqua; */
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.bottom-img{
+    width: 50%;
+    height: 49%;
+    /* background-color: aqua; */
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.top-img img{
+    width: 150px;
+    height: 180px;
+}
+
+.bottom-img img{
+    width: 150px;
+    height: 180px;
+}
+
+.h1{
+    font-size: 20px;
+}
+.feature-products .product {
+    margin-bottom: 20px;
+}
+
+.product img {
+    width: 100%;
+  
+}
+
+.footer {
+    background-color: #232f3e;
+    color: white;
+    padding: 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.tirth .product img:hover {
+    transition: .8 s;
+    transform: scale(1.05);
+
+}
+
+
+

@@ -1,0 +1,443 @@
+body{
+    background-color: black;
+    justify-content: center;
+}
+.navbar{
+    display: flex;
+    gap: 3%;
+    justify-content: center;
+}
+.text1 a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.button a{
+    background-color: rgb(70, 68, 68);
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent2{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 250px;
+    width: 450px;
+}
+.img2{
+    justify-content: center;
+    background-color: aqua;
+    border-radius: 10px;
+    gap: 5%;
+    width: 200px;
+    height: 230px;
+}
+.text2{
+    color: white; 
+    justify-content: center;  
+}
+.prent3{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    height: 30px;
+    color: white;
+}
+.asus{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+.prent4{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 230px;
+    height: 210px;
+}
+.text4{
+    color: white;
+}
+.prent5{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 230px;
+    height: 210px;
+}
+.text5{
+    color: white;
+}
+.asus2{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent6{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 200px;
+    height: 205px;
+}
+.text6{
+    color: white;
+
+}
+.prent7{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 8%;
+    height: 205px;
+    width: 340px;
+    text-align: center;
+}
+.img6 i{
+    /* text-align: center; */
+    font-size: 50px;
+    color: white;
+    gap: 5%;
+}
+.text7{
+    color: white;
+}
+.prent8{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 205px;
+    width: 300px;
+    text-align: center;
+}
+.img7 i{
+    color: white;
+    font-size: 60px;
+}
+.text8{
+    color: white;
+}
+.asus3{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent9{
+    display: flex;
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    justify-content: center;
+    gap: 5%;
+    height: 180px;
+    width: 500px;
+    color: white;
+    text-align: center;
+}
+.text9{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text9 h1{
+    font-size: 50px;
+}
+
+.text10{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text10 h1{
+    font-size: 50px;
+}
+
+.text11{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text11 h1{
+    font-size: 50px;
+}
+.prent10{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 180px;
+    width: 450px;
+    color: white;
+    font-size: 20px;
+}
+.text12 h1 samp{
+    color: #2336e1;
+}
+
+
+
+@media (min-width:1px) and (max-width:426px)  {
+    .main
+    {
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus2{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus3{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+}
+
+@media (min-width:427px) and (max-width:768px)  {
+    .main
+    {
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus{
+        display: grid;
+        grid-template-columns: repeat(2,0.2fr);
+    }
+    .asus2{
+        display: grid;
+        grid-template-columns: repeat(2,0.2fr);
+    }
+    .asus3{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+}body{
+    background-color: black;
+    justify-content: center;
+}
+.navbar{
+    display: flex;
+    gap: 3%;
+    justify-content: center;
+}
+.text1 a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.button a{
+    background-color: rgb(70, 68, 68);
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    border-radius: 5px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent2{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 250px;
+    width: 450px;
+}
+.img2{
+    justify-content: center;
+    background-color: aqua;
+    border-radius: 10px;
+    gap: 5%;
+    width: 200px;
+    height: 230px;
+}
+.text2{
+    color: white; 
+    justify-content: center;  
+}
+.prent3{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    height: 30px;
+    color: white;
+}
+.asus{
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+.prent4{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 230px;
+    height: 210px;
+}
+.text4{
+    color: white;
+}
+.prent5{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 230px;
+    height: 210px;
+}
+.text5{
+    color: white;
+}
+.asus2{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent6{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    width: 200px;
+    height: 205px;
+}
+.text6{
+    color: white;
+
+}
+.prent7{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 8%;
+    height: 205px;
+    width: 340px;
+    text-align: center;
+}
+.img6 i{
+    /* text-align: center; */
+    font-size: 50px;
+    color: white;
+    gap: 5%;
+}
+.text7{
+    color: white;
+}
+.prent8{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 205px;
+    width: 300px;
+    text-align: center;
+}
+.img7 i{
+    color: white;
+    font-size: 60px;
+}
+.text8{
+    color: white;
+}
+.asus3{
+    display: flex;
+    justify-content: center;
+    gap: 2.5%;
+}
+.prent9{
+    display: flex;
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    justify-content: center;
+    gap: 5%;
+    height: 180px;
+    width: 500px;
+    color: white;
+    text-align: center;
+}
+.text9{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text9 h1{
+    font-size: 50px;
+}
+
+.text10{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text10 h1{
+    font-size: 50px;
+}
+
+.text11{
+    background-color: rgb(41, 40, 40);
+    width: 170px;
+    height: 170px;
+    border-radius: 10px;
+}
+.text11 h1{
+    font-size: 50px;
+}
+.prent10{
+    background-color: rgb(70, 68, 68);
+    border-radius: 10px;
+    gap: 5%;
+    height: 180px;
+    width: 450px;
+    color: white;
+    font-size: 20px;
+}
+.text12 h1 samp{
+    color: #2336e1;
+}
+
+
+
+@media (min-width:1px) and (max-width:426px)  {
+    .main
+    {
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus2{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus3{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+}
+
+@media (min-width:427px) and (max-width:768px)  {
+    .main
+    {
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+    .asus{
+        display: grid;
+        grid-template-columns: repeat(2,0.2fr);
+    }
+    .asus2{
+        display: grid;
+        grid-template-columns: repeat(2,0.2fr);
+    }
+    .asus3{
+        display: grid;
+        grid-template-columns: repeat(1,0.2fr);
+    }
+}

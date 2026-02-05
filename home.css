@@ -1,0 +1,72 @@
+.d1 h6 {
+    font-size: 25px;
+    color: gray;
+}
+
+.d2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.h2 {
+    color: lightgray;
+}
+
+.p1 {
+    font-size: 25px;
+    color: lightgray;
+}
+
+.con {
+    padding: 20px;
+    color: lightgray;
+    font-size: 50px;
+
+}
+
+.d3 {
+    color: gray;
+    font-size: 25px;
+    margin-left: 50px;
+
+}
+
+.d4 {
+    
+}
+
+.d2 .tirth img:hover {
+    transition: .8s;
+    transform: scale(1.05);
+}
+
+@media (min-width:1px) and (max-width:426px) {
+    .d1 h6 {
+        font-size: 15px;
+    }
+
+    .p1 {
+        font-size: 20px;
+    }
+
+    .d2 img {
+        display: flex ;
+        flex-direction: column;
+        width: 100px;
+        height: 100px;
+    }
+
+    .con {
+        font-size: 20px;
+    }
+
+    .d3 p {
+        font-size: 15px;
+        display: grid;
+        grid-template-columns: repeat(2, -0.1fr);
+    }
+
+}
+
+
+    

@@ -1,0 +1,210 @@
+    .child{
+        display: flex;
+        justify-content: center;
+        background-image:url(https://img.freepik.com/premium-photo/closeup-autumn-dry-leaf-textured-wallpaper-creative-forest-leaf-banner-postcard-book-illustration-card-created-with-generative-ai-tools_186802-9463.jpg) ;
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: left;
+        flex-direction: column;
+        block-size: initial;
+        color: white;
+        height: 730px;
+    
+
+    }
+    .child a{
+        font-size: 30px;
+        color: white;
+    }
+
+    .prent{
+        font-size: 20px;
+        justify-content: space-evenly;
+        display: flex;
+        text-decoration: none;
+
+    }
+    .prent a{
+        color: white;
+        text-align: none;
+        text-decoration: none;
+    }
+
+    .rel{
+        text-align: center;
+        font-size: 55px;
+        padding-right: 50%;
+    }
+
+    .nav{
+        text-align: center;
+        font-size: 20px;
+        padding-right: 50%;
+    }
+
+    .navbar{
+        text-align: center;
+        font-size: 15px;
+        /* text-decoration: none; */
+        padding-right: 50%;
+    }
+
+    .rutu{
+        justify-content: center;
+        color: white;
+        background-color: black;
+        text-align: center;
+    }
+    .rutu h1{
+        font-size: 50px;
+    }
+
+    .rutu a{
+        color: white;
+        text-align: none;
+        font-size: 25px;
+        text-decoration: none;
+    }
+
+    .rd{
+        justify-content: center;
+        color: black;
+        text-align: left;
+    }
+
+    .rd h1{
+        font-size: 50px;
+    }
+    .dr{
+        justify-content: space-evenly;
+        display: flex;
+        text-align: center;
+    }
+
+    .moto{
+        float: right;
+        height: 50%;
+        width: 50%;
+
+    }
+
+    .moto1{
+    /* float: left; */
+    font-size: 20px;
+
+
+    }
+
+    .moto1 h1{
+        font-size: 35px;
+        display: flex;
+    }
+
+    .moto1 a{
+        color: black;
+        font-size: 25px;
+    }
+
+    .eng{
+        justify-content: space-evenly;
+        text-align: center;
+        background-color: black;
+        color: white;
+
+    }
+
+    .eng1{
+        text-align: center;
+        background-color: black;
+        justify-content: center;
+    }
+
+    .eng2 a{
+        text-decoration: none;
+        color: white;
+        font-size: 35px;
+        border-color: black;
+        border: 5px;
+    }
+
+    .sl1{
+        text-align: center;
+        background-color: red ;
+        justify-content: space-evenly;
+    }
+
+    .sl2 a{
+        text-decoration: none;
+        color: white;
+        font-size: 35px;
+        border-color: black;
+        border: 5px;
+    }
+
+    .al1{
+        text-align: center;
+        background-color: red ;
+        justify-content: space-evenly;
+    }
+
+    .al2 a{
+        text-decoration: none;
+        color: white;
+        font-size: 35px;
+        border-color: black;
+        border: 5px;
+    }
+
+    .out{
+        background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20210908/pngtree-desert-blue-sky-and-white-clouds-morning-desert-spring-material-photography-image_832764.jpg);
+        display: flex;
+        justify-content: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        text-align: left;
+        flex-direction: column;
+        block-size: initial;
+        height: 730px;
+    }
+
+    .out1{
+        color: rgb(23, 22, 22);
+    }
+
+    .line{
+        background-color: black;
+        color: white;
+        justify-content: space-evenly;
+        display: flex;
+        text-align: center;
+    }
+
+    .mak{
+    
+        text-align: center;
+    }
+
+
+
+    .mak h1{
+        font-size: 40px;
+    }
+    .mak p{
+        font-size: 25px;
+    }
+
+    .poco{
+        font-size: 25px;
+    }
+
+    .boss{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+
+    }
+
+    .com{
+        justify-content: center;
+        text-align: center;
+    }
